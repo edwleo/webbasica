@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <!-- Forma 3 - Estilos se pueden utilizar a nivel de proyecto -->
+  <link rel="stylesheet" href="css/estilos1.css">
+
+  <!-- Forma 4 - Librerías CDN => Bootstrap, Foundation, Bulma, Tailwind -->
+  <!-- No se estará utilizando en este archivo -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body>
+  <!-- Forma 2 ETIQUETA - Localmente -->
+  <style>
+    /* Conjunto atributos reutilizables */
+    .contenido{
+      color: brown;
+      text-align: right;
+      border: 3px dashed green;
+      padding: 3rem;
+      font-style: italic;
+    }
+  </style>
+
+  <!-- Forma 1 CSS ATRIBUTO - No se recomienda -->
+  <p style="color:blue; text-align: center; border: 1px solid gray; padding: 2rem;">
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum commodi, suscipit earum sapiente molestias cum quae. Officia fugit deserunt voluptas in, cumque pariatur nostrum cupiditate et repudiandae quidem veniam rem?
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum commodi, suscipit earum sapiente molestias cum quae. Officia fugit deserunt voluptas in, cumque pariatur nostrum cupiditate et repudiandae quidem veniam rem?
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum commodi, suscipit earum sapiente molestias cum quae. Officia fugit deserunt voluptas in, cumque pariatur nostrum cupiditate et repudiandae quidem veniam rem?
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum commodi, suscipit earum sapiente molestias cum quae. Officia fugit deserunt voluptas in, cumque pariatur nostrum cupiditate et repudiandae quidem veniam rem?
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum commodi, suscipit earum sapiente molestias cum quae. Officia fugit deserunt voluptas in, cumque pariatur nostrum cupiditate et repudiandae quidem veniam rem?
+  </p>
+
+  <p class="contenido">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis praesentium soluta provident ut architecto natus distinctio tempora odio repellendus omnis, adipisci iusto magnam similique aliquid ratione id deserunt? In, autem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis praesentium soluta provident ut architecto natus distinctio tempora odio repellendus omnis, adipisci iusto magnam similique aliquid ratione id deserunt? In, autem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis praesentium soluta provident ut architecto natus distinctio tempora odio repellendus omnis, adipisci iusto magnam similique aliquid ratione id deserunt? In, autem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis praesentium soluta provident ut architecto natus distinctio tempora odio repellendus omnis, adipisci iusto magnam similique aliquid ratione id deserunt? In, autem.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis praesentium soluta provident ut architecto natus distinctio tempora odio repellendus omnis, adipisci iusto magnam similique aliquid ratione id deserunt? In, autem.
+  </p>
+
+  <div class="contenido">
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio fugit officia nobis, optio officiis placeat molestiae quisquam provident, minima libero impedit accusantium necessitatibus rem sunt eius incidunt vero saepe nulla?
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio fugit officia nobis, optio officiis placeat molestiae quisquam provident, minima libero impedit accusantium necessitatibus rem sunt eius incidunt vero saepe nulla?
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio fugit officia nobis, optio officiis placeat molestiae quisquam provident, minima libero impedit accusantium necessitatibus rem sunt eius incidunt vero saepe nulla?
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio fugit officia nobis, optio officiis placeat molestiae quisquam provident, minima libero impedit accusantium necessitatibus rem sunt eius incidunt vero saepe nulla?
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio fugit officia nobis, optio officiis placeat molestiae quisquam provident, minima libero impedit accusantium necessitatibus rem sunt eius incidunt vero saepe nulla?
+  </div>
+
+  <button class="boton">Acción 1</button>
+  <button class="boton">Acción 2</button>
+
+</body>
+</html>
